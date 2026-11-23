@@ -3,14 +3,16 @@ vim.filetype.add({
   extension = {
     arb = "json",
     conf = "ini",
+    d2 = "d2",
     env = "dotenv",
     kbd = "lisp",
     log = "log",
     sld = "scheme",
     sls = "scheme",
     sps = "scheme",
-    wgsl = "wgsl",
     wesl = "wesl",
+    wgsl = "wgsl",
+
     service = "systemd",
     socket = "systemd",
     timer = "systemd",

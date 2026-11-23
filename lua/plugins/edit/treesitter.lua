@@ -81,6 +81,12 @@ return {
             queries = "queries",
           },
         },
+        d2 = {
+          install_info = {
+            url = "https://github.com/ravsii/tree-sitter-d2",
+            queries = "queries",
+          },
+        },
       },
     },
   },
