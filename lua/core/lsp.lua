@@ -2,7 +2,14 @@
 -- `lsp/*.lua` configs are on rtp before `vim.lsp.enable` resolves them.
 require("lspconfig")
 
-local rust_ls = vim.env.RA == "true" and "rust_analyzer" or "rust_glancer"
+local rust_ls
+if vim.env.LSPMUX == "true" then
+  rust_ls = "lspmux"
+elseif vim.env.RA == "true" then
+  rust_ls = "rust_analyzer"
+else
+  rust_ls = "rust_glancer"
+end
 vim.lsp.enable({
   "bashls",
   "biome",

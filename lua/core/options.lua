@@ -33,6 +33,9 @@ opt.mouse = "a" -- enable mouse in all modes
 opt.virtualedit = "block" -- allow cursor beyond end-of-line in visual block
 opt.confirm = true -- prompt to save instead of failing on :q
 opt.clipboard = "unnamedplus" -- sync with system clipboard (disabled over SSH)
+if vim.env.SSH_TTY ~= nil and vim.env.SSH_TTY ~= "" then
+  g.clipboard = "osc52"
+end
 opt.textwidth = 0
 
 -- ── Indentation ────────────────────────────────────────────────────

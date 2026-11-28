@@ -55,7 +55,7 @@ return {
     icon = { icon = "󰂺 ", color = "blue" },
   },
   {
-    "gr",
+    "grr",
     function()
       Snacks.picker.lsp_references()
     end,
