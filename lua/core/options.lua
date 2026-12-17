@@ -32,8 +32,10 @@ opt.signcolumn = "yes" -- always show sign column (avoids layout shift)
 opt.mouse = "a" -- enable mouse in all modes
 opt.virtualedit = "block" -- allow cursor beyond end-of-line in visual block
 opt.confirm = true -- prompt to save instead of failing on :q
+local termfeatures = vim.g.termfeatures or {}
+local supports_osc52 = termfeatures.osc52 == true
 opt.clipboard = "unnamedplus" -- sync with system clipboard (disabled over SSH)
-if vim.env.SSH_TTY ~= nil and vim.env.SSH_TTY ~= "" then
+if vim.env.SSH_TTY ~= nil and vim.env.SSH_TTY ~= "" and supports_osc52 then
   g.clipboard = "osc52"
 end
 opt.textwidth = 0
